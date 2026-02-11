@@ -151,21 +151,18 @@ export default function ContactPage() {
 
         {/* Map Section */}
         <section className="mt-16">
-  <h2 className="text-2xl font-bold text-slate-800 mb-6">Find Us</h2>
-  <div className="bg-slate-200 rounded-lg shadow-lg h-64 w-full flex items-center justify-center overflow-hidden">
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2478.952921930731!2d-2.9961521999999996!3d51.587426199999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4871e7d940191a75%3A0xb0bbec4d0914fc39!2sGeek%20Retreat%20Newport!5e0!3m2!1sen!2suk!4v1745843663881!5m2!1sen!2suk"
-      width="100%"
-      height="100%"
-      style={{ border: 0 }}
-  
-      loading="lazy"
-      referrerPolicy="no-referrer-when-downgrade"
-    ></iframe>
-  </div>
- 
-</section>
-
+          <h2 className="text-2xl font-bold text-slate-800 mb-6">Find Us</h2>
+          <div className="bg-slate-200 rounded-lg shadow-lg h-64 w-full flex items-center justify-center overflow-hidden">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2478.952921930731!2d-2.9961521999999996!3d51.587426199999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4871e7d940191a75%3A0xb0bbec4d0914fc39!2sGeek%20Retreat%20Newport!5e0!3m2!1sen!2suk!4v1745843663881!5m2!1sen!2suk"
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </section>
       </div>
     </div>
   );
